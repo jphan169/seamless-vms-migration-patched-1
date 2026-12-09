@@ -37,3 +37,7 @@
     # the server id only: a name is the tenant's, and the control plane's failure classifier
     # reads these lines (Seamless Migrate review RV7-02)
     label: "{{ item['id'] }}"
+# Only reached when the preceding scan/export tasks succeeded.
+- name: Ensure workloads resource file exists after successful export
+  os_migrate.os_migrate.ensure_resources_file:
+    path: "{{ os_migrate_data_dir }}/workloads.yml"

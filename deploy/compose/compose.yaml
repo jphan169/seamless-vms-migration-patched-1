@@ -205,12 +205,21 @@ services:
       resources:
         limits:
           memory: 3g
-
 networks:
   backend:
+    driver: bridge
     internal: true        # postgres <-> seamless only: no route to the outside, nothing published
-  frontend: {}            # seamless <-> jev, and the way out to clouds / host agentmemory
-
+    driver_opts:
+      com.docker.network.driver.mtu: "1450"
+  frontend:
+    driver: bridge        # seamless <-> jev, and the way out to clouds / host agentmemory
+    driver_opts:
+      com.docker.network.driver.mtu: "1450"
+        #networks:
+        #  backend:
+        #    internal: true        # postgres <-> seamless only: no route to the outside, nothing published
+        #  frontend: {}            # seamless <-> jev, and the way out to clouds / host agentmemory
+        #
 volumes:
   pgdata: {}
   seamless-data: {}

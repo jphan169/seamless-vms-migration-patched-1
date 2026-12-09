@@ -1,0 +1,40 @@
+{
+ "collection_info": {
+  "namespace": "os_migrate",
+  "name": "os_migrate",
+  "version": "1.1.0",
+  "authors": [
+   "Jiri Stransky <jistr@redhat.com>",
+   "Carlos Camacho <ccamacho@redhat.com>",
+   "Ryan Brady <rbrady@redhat.com>",
+   "Sagi Shnaidman <sshnaidm@redhat.com>",
+   "Matthew Arnold <marnold@redhat.com>",
+   "Adrian Brown <adrbrown@redhat.com>",
+   "os-migrate (https://github.com/os-migrate)"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "openstack",
+   "migrations",
+   "cloud"
+  ],
+  "description": "OpenStack tenant migration tooling, with warm (snapshot pre-copy and chunk delta sync) workload migration to Red Hat OpenStack Services on OpenShift (RHOSO) 18.0",
+  "license": [
+   "Apache-2.0"
+  ],
+  "license_file": null,
+  "dependencies": {},
+  "repository": "https://github.com/os-migrate/os-migrate",
+  "documentation": null,
+  "homepage": "https://github.com/os-migrate/os-migrate",
+  "issues": "https://github.com/os-migrate/os-migrate/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "1c8e8f684e9f84ec6b071ecc4d51f84c32dfb9b248e29690908a295b832be699",
+  "format": 1
+ },
+ "format": 1
+}

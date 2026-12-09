@@ -91,7 +91,7 @@ from ansible.module_utils.basic import AnsibleModule
 from ansible_collections.os_migrate.os_migrate.plugins.module_utils import filesystem
 from ansible_collections.os_migrate.os_migrate.plugins.module_utils import os_auth
 from ansible_collections.os_migrate.os_migrate.plugins.module_utils import server
-
+from ansible_collections.os_migrate.os_migrate.plugins.module_utils import guest_metadata
 
 def run_module():
     argument_spec = os_auth.openstack_full_argument_spec(
@@ -118,7 +118,12 @@ def run_module():
         module.params["name"], ignore_missing=False
     )
     sdk_server = conn.compute.get_server(sdk_server_nodetails["id"])
+
     srv = server.Server.from_sdk(conn, sdk_server)
+#ADD Metadata boot image
+    srv.info()["boot_image_metadata"] = guest_metadata.source_boot_metadata(
+        conn, sdk_server, server.server_volumes(conn, sdk_server)
+    )
     srv.update_migration_params(module.params["migration_params"])
 
     result["changed"] = filesystem.write_or_replace_resource(module.params["path"], srv)

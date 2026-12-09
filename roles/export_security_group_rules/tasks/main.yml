@@ -33,3 +33,7 @@
     client_cert: "{{ os_migrate_src_client_cert | default(omit) }}"
     client_key: "{{ os_migrate_src_client_key | default(omit) }}"
   loop: "{{ export_security_groups_ids_names }}"
+# Only reached when the preceding scan/export tasks succeeded.
+- name: Ensure security_group_rules resource file exists after successful export
+  os_migrate.os_migrate.ensure_resources_file:
+    path: "{{ os_migrate_data_dir }}/security_group_rules.yml"

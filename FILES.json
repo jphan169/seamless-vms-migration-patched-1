@@ -1,0 +1,3582 @@
+{
+ "files": [
+  {
+   "name": ".",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "requirements.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6485dc8a7c20c6f60431da6b78d8d8ffc5a0f9cd30266e689c3273864e3788bb",
+   "format": 1
+  },
+  {
+   "name": "CHANGELOG.rst",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ca476fa1cdfb0a0b6647bd9ce303f7fdab1293f1da00afbc653d2bb1f204e59b",
+   "format": 1
+  },
+  {
+   "name": "LICENSE",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+   "format": 1
+  },
+  {
+   "name": "README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d9ed7df79da31615fe16bfc01947702d49233a32295e1937438f77034ddb5ec8",
+   "format": 1
+  },
+  {
+   "name": "plugins",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/server_volume.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0b1d35d06585a56a00da57425cd2faa18c24e9cc57d58b9d4be2b1620b4e2bef",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/user.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ea76483479d68a68309f790721528261474aa0ea1894f2e7faf6192cdee9d66a",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/validation.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9f6b8144db2b81dc8d2238e3655a2a4ccb94f831fdefd223f4dfb172ed86d27c",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/osm_resource.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c62a5f5c3827c14424c5be22babe7544ee864721197ab3b2202b672afe11e442",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/resource.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "33f67a57e0da4eb4f3484c62f03f8b0a00b8511bb634ac061179bba12b3b2034",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/warm_migration.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "40fb9d3fe2733f837ab6b91e206b60c4b170e435264322398cb96a9d2bea4585",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/subnet.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9d2fd7a5321a24edaf222b2783f676bb4580bab4c254c36e4d2430988f239e3f",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/image.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c2d2038f9e8ee6b2f2bb7f619be38d09897fa865d4c722cbdd6b3bda57ab2888",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/common.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "10b23327908ccabdc65073cc96ac35efdd3513b92ead934899295bf02eac1f4a",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/resource_map.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5243e8031ec29ad7a09c292973988db6c2df96420aa57eb7cf4686662d859630",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/network.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "066c076d69c83c645847697be4ae60c8d8888b43a0027f8c45b15e0204216086",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/reference.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2a74ec0c72c92a850fae25164943fc5c23f1626e7465ba2bd2b491fd35302e8a",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/volume_common.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2321d063e0b627683b3895008e2392189407138da42ff8800034cfe80fed2c61",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/serialization.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "22cb7129b7db8a55441b26e1a1371379f3881eac196c4f64fbc2e9c523365687",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/user_project_role_assignment.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "cda277c845afc7bd5011102388f72b741924e41cf5c5926502f988c788ee06a2",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/server_floating_ip.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d7e1805432cf5ce8b74564f353ccc0ca395abc362fff4975e177c87477df75d5",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/router_interface.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8667f61072114b292af32d26e297aa6f2b5b62e44c1d62e1dfb70c57918ca343",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/blocksync.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "486e4468bceab26e4c6a0b420bcc98e903128d94452280e62f3d86a8a8ae2841",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/project.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "20fb89c917f9826060618e01895c885fab3e9127e86eb1cf091d105b41cb054e",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/exc.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "153ef50adfcf2e89a97ba998cb8e81cae5b4a89deb4e160caa3e730051e606b6",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/flavor.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "170433d8e6bed15c4ad07879d3442ecaea1dd5d847d7cfcd615c06ae22f85a60",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/server.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7abe3c0c23146c5aae35c8e84e2795573c63bb0ee5535437b3c070516e1aebc9",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/conversion_link.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0ba0963c3f01ab1e8d2c9eb9ab9634d50b96454f14acdf3c5b9e66808fc4fe41",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/security_group_rule.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b2395c51f08a0cb82bd05e268db7a823040e8729e534e36e425148f7df57f829",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/const.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8e89cc0c16b235c5bd13c044a18731fd12ccd7a279488693b31cc730c1d600d1",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/server_port.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1128f51e41940c2b3994645c75955e92b101cbba76fe94a52f4f59b660510f43",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/security_group.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4f208166503aa5e07867def40aed34a733ba71d25c5b7541f9d7016c9643838c",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/keypair.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9faa6940e8d7b30cc07b1b7e8770b3923f4ddb3b5ffb5d182d20f69198c589a7",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/router.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b72363794f2a748f0a4b5beb24b222bb45e60cf482c944f3005b9911d94e99da",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/extents.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ec04eb0a57c9554d34b30eaad36cae61931b6b8f7ebbef0f42fa44e3b24ba65a",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/os_auth.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "69cc3150033b2a1079cc9ffd7ff7d5ddf958fe3dd572d90ae61bf1514eb2c36a",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/filesystem.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "39fd656c963b20ba0b501e25dee69981de3a41c087a838cd72148e7035511762",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/ironic.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "cdc32eb062140e9f126ed0bd98b0740a076aa977743993110fc014d35df3ce3d",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/openstack.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5ddb2d3912ff06adb0b6895b34ece5889b9881524a7a2e1096edf69e2918059c",
+   "format": 1
+  },
+  {
+   "name": "plugins/doc_fragments",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/doc_fragments/openstack.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4bef74295d9de0227a5235e216252480c9841953c13badce9020727a199791fb",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_rollback.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e964af513f2a9b335aa651c5bfc92a7da3a2d211322d86fc42e551a18aee2d46",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_router.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "da862b3ab856b4186e3955456eac6807021a28a3a0495cb83ac850bb41d14950",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_volumes_export.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0f8db4cf04718b4050ad4eff629425df47d1fb5a85859ad57c1e8db2010cdb1c",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_dst_check.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e80ea7daf1df67d38691a4fb3cb63d18957a3911e800962d5182200cec8948ff",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_security_group.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8f359a07659e486112bbcc8f63d0dbc6db27ee2e1206b464a3ae0df6555c885d",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_security_group_rule.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f5c58d1dd3c2b77b908c17e232ebdfe3ffd2e75c3c38c3255540051db4c1172e",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/conversion_host_link.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2ef88bb410a03c079d1baa79f860526c04ef957b45c871d9b44f2b81f73cedc1",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_src_cleanup.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ff53e5acc3f11b89a1bec688fcfcdf5d4219ef0efea6fe7b1a8d89d9e3fe2a6d",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_router.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "412cf0a472237923997f600422e5be13286de8c05eada85e1375e638b3ef449f",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_create_instance.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5b52dd81bb77fac01ff3c13a722ace6aeef3db26b2c20c2aa9bc868601863598",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_export_volume_map.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f0108ce4e90885e30385ac69f811a9a8e50ae67c1b8f51f345abf04cd98c0016",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/os_routers_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e849928b7cd84b36d013e760ba821746bf19b0bc3338b957d33d56b037dbcc3a",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_warm_snapshot.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e749b45c771dd0b9a489c9ca9ecb82e89295137b6617942ffbc63220fa172458",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_transfer_volumes.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6fa64fab35f6c8aa753cdcb0afa782ce0e0e57747e7d6c7a62846caaf2decc9b",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_subnet.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "965ad6d84cd4ad9fae79b640837b5a9d837713648eed8eb16ecadd46c0c318de",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_user_project_role_assignment.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "cad26ba7f633a73bcf0672f7d9de990594d5b44e855ea9a1f4ca10422f190cfa",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/os_conversion_host_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "06a3b092f397df17509bad9d3fb2b49d7d8e85303f39074dc79f42f25467adf5",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_user.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "eb361798f16312b0f8b7f572576af57d1e8007fcd1a9bed353a19069728c782b",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_router_interfaces.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2e33ddacc21497a31fb3e83dd217a8977cc87fb2a41ba31403529f3cbe66f569",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/os_security_groups_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f02a43e98ca2fd3aa8379f1213e38c4aa5760c12039a6f432b1f956a2b680b37",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/read_resources.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c00fa01dd3c3af855c86938011796e680650cd3bc8b699bd8208a08b6edbb962",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_security_group.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c9c15473060c6e5348a7daf304c4c84d26645325e57a548c691002892c5aceb2",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_network.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4cc2185d1993036d13cc94b1203e4b2f1557a36b5d9b8075ed8c3591a2797163",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_keypair.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6d196e276149172644ed5ac548c1fe581058e3e23461b8969f92ce4fba0312f9",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/validate_resource_files.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a5af701b8b79fdf3a375391cf63268b1e151181d500e956fdd177ab31590f399",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/os_keypairs_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "30bf2becd473b5e1e2e12e79a5c4aaf744ef7255007d4a388aafa1b9371ec731",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_user_project_role_assignment.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fe3b9053616ad94561f954658ed25dbdfff7315c9eefb64d16049093be858f8d",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_src_check.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "af301178b399718b911d68631ccbe6a8d6af0ee13b3c2163b03afeaca1b98496",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_workload.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9304ef58628d3bab4979daf536aa54a667dd73475b5eb933525c3e6463dc5800",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_volumes_src_cleanup.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "674317e803b496d4b80a2786f0417579557658dee494750d1d8ca522925b3aca",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_security_group_rules.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a0394ac4574c8697bae025e843ad4fa45450154571ccd13d0966aa5da9a438eb",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_project.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e3a9778c471a1308311cc7ed10586b54edc28ac795681326b5829674687a3aba",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_export_volumes.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "dfa25d9ab4c6e0eb22ebebd13cb27d87d7ee50030fe7dee5b67bceb63dfcd140",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_warm_sync.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "83b7962a9748bcedf5fb85060014e174712c2651eb17b7428b7387a0937e9fb8",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_router_interface.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ded7133e59ec84c6b188a2751803cab8a9fddf47a125cf4b8d4c0b36bdbe09b5",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_image.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c72ca01bcb77f063653d4553d5f3c8ccc3f2354946287d115982dd68143442c5",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_subnet.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "404de1a47d9d600180bcaa449dfdc9bf6d36344c84df84522f5066ddac29a2e6",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_network.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "35e1df4685d49b7edd31b712dfcf6041250634755f4e68f31937b8442446dea0",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_user.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d6047d24df6c8e692fe87af3972fea504d8a1779cce8184d61b154940640c543",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/os_role_assignments_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a6f4846866f8ec9a38b6a3364be49237d112a9a3c2e14e2b2a80dd632d75b834",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_keypair.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c37f99b82ab00b908ac4077b73bf79ac8717a0c20e82b3d47d5246b3543fa5f4",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_project.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8ef1e1d0a58a3fb78cb133f44c2562aa5694b4e701bf243985c18fd1067a6b8b",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_prelim.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "56e53c47bcf005880bf56df1454ba54be9249e0b9784f07b39985c278b18bccf",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/update_workload_nbdkit_uris.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a4c292578e80e1fdd3695354354337459f98029c575b660eaa8da45dbfa505ef",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_volumes_transfer.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "42b1c60800ac6333261d3696507600a17a2933eefd777f0a3fc8953f5a0b8373",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_flavor.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "71b8b69f57622140bcef65faba56718d005771889ec346a0c80b3f85fc325abf",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/import_workload_dst_failure_cleanup.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1dca6c483988d0822748a432014e9f1a6c9eb9916d8e9cefed16eae8d0c5e9d6",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_image_meta.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4e26522424a2516b3572535398057b232ad290343ad54054dd91df2fd4763da2",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_detached_volume.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "dafa2dc962c5aa459ae28905226c33ddfffc757f83cfda7ac5d186f66fd68ae2",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/auth_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5f687bc08efc28c4373e8b3d8a21c78af666ea5aa49817783cc2a9896f3fcc77",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_flavor.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5ec1fab01d8b92bb22f7db34704c4e8f992ffeb05f785b4f959b55534865b646",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/export_image_blob.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7965702cffc3d2cbe52b2863057769ef0d33b4348f725daa04e2a5ce67355577",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/server_volume.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "17cd28b2630e466502c487393f746e3404d98595e6bdedb884008b6b22dfcfd9",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/volume_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8286f19fa4a5ae328f1f7202807821de1afcfc9ef9bb05d51d97954cb9595704",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/port.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c52cbb49d812b1f9d8e70693d2379b8d9cd171b3deaf680a3fb7b1c73c46e308",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/identity_user_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2a30bb3c094c5b96b00fca2ecfc8859ba11587925843acb3e942ebd44f997add",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/subnet.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "35af0e66dec1554dbb6b01121ba968c293a6adbed4c29e03ea7399573cf9250b",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/image.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0f6abfe9b73a264f897ad8da025d98e87f0dc1f93c5bee10272432de2c06430f",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/server_action.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5cda8a180367bb7547a1ff1b055d07c9babd7647f860cd7c82337a58722b3b66",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/image_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8cd2366d481c9c7f6e56ae6033fa9c6b60deeba67ecfac636e4268d6cef4edab",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/network.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d8e3b71382637d3f323dfa479b4c651ad7fb2d61286c9b7fb9b4d4083687bd4c",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/networks_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f3a40c3c2741610cf3c70e8be5801cdbe8d9e91068b7141176b2fd7a39b06b92",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/compute_flavor_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a00446b57a1ba405942c4cadc7bd468e5ef87e8716c556bab7c60affe33f2f28",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/server_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f3f656215f70bc8511f6f9bd37ae7bc57d333387a04cbb237dd42d3063bffd7c",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/project_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "32f453d88f1d6ecf33a67101f0a49c036ff899da5c3a154efe6ee9c967fedce5",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/auth.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "42dd1212c1392b3d5fc4e9636d65a63db6c77a0b26597f69c7ca4ca66a340bf3",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/project.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "61dc413af98e4f4074868af00b0f31ee4b6fbcfaa946d892e485da0fad8614eb",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/floating_ip.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "98ee88bec78123ad3087b04d7637043905e6f45b45db01427e5f7bbecb808388",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/server.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "aa52623ff515bf21e0dd907efc1675d0e78019679e75069f2e111b7b6379b0d1",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/security_group_rule.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "01ac43cd4863ad3c1c699ddb574bde14fb707fc1b9b747a727e456714cde6924",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/security_group.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2913b9711b435f78523c349f0171c536bfdf6c052d5160116ef9f68db18282e9",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/keypair.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "80abfcc8c7cef553078f27455fa30d5b87b4bff1d44fcba000e7d3094a8f4220",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/identity_domain.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e07880030fb75a11f62d4cb14b812b77f482ffd64e36001b58c7346ffcb93a40",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/router.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "638d774ded044b8c61dce2d943beb760ebcbb97e1e78f32f4b2bbfd09dc6617d",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/identity_role.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a75da2bac6745ddc19016e459e0375ed7375b1bea5cf6bd094a3f0cc75909ab0",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/compute_flavor.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f12456b705b7002007c5fd7b00893b586f01010fafe286b5774709022949647",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/role_assignment.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3a07ee18ff481817327cd6d9751282f5f6c19d058b66f0533ab86f41ce8d6376",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/subnets_info.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e2801830c3a43213f09bc79e7a44d9ec57967e0d62d5cdc17dfe0b15da171874",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/volume.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "18cd97172c712b249fa0c06c173fa79e8e4f7d0a625680247e8aee1c21416703",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/identity_user.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a98807c38c69e1a6bfa7b6f4b53480e897be91652cd0efea6f0248b06952f909",
+   "format": 1
+  },
+  {
+   "name": "plugins/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3b816e1e03b03745558632e5d8b4cdf08a3b2289d125357fb12e273b87b77450",
+   "format": 1
+  },
+  {
+   "name": "plugins/filter",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/filter/stringfilter.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5767072bd1102e8b0d4cf0b7bbb8fa35ed8aed30b232bc263ae4b26b7a335470",
+   "format": 1
+  },
+  {
+   "name": "plugins/filter/json_query.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5781d33fb641f0a2ac0dff1fdb64761162d261340738c3bfa39c675cd406c0ee",
+   "format": 1
+  },
+  {
+   "name": "playbooks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_subnets.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "15cc6e78a8257168c4bf84c1f2b0576a43ae7c95f90e8f6517a4261734e6727a",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_projects.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "075d41aa35be97a5ba91684b6670abe4c73d4ab4ae26bb9806094d602bfc9415",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_detached_volumes.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c0f5bc123267aec787a55481f0a36d634f4b622d8dc0d83ddae632d880af8897",
+   "format": 1
+  },
+  {
+   "name": "playbooks/delete_conversion_hosts.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "47fb544120ce823a5ed421d501b0c5b4324678550902fb0bc2176c1af9582cb1",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_workloads_cutover.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0681fd7cdb338a7937f5c9f0a1671504fcade6f8a02bd7f84c1f2b7b013be93b",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_detached_volumes.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7d0caf5145f9242c589c237f72724e764a13334d0ce5b39534044d12c195345d",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_users_keypairs.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5a2aaa743aef8f45e9e7f25e4173bd37ca5df34207956d8c2f1ac8750b298482",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_flavors.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "14a9a322daaa60b5fa755ced69f426dcafeec37ddff1827db93c2a9711a73a33",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_users.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f3164bdd738171af3da1d225e3c8ee3156fb9076f1fbcd8e11e7f77e4911e311",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_workloads.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5219fda72d78bbd4358d6d113f9807242b4c19809efaa33c13e591ab6d2a1d37",
+   "format": 1
+  },
+  {
+   "name": "playbooks/validate_data_dir.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ce93023cba11cc1c3b70b54d443761cad942d0c8eda5842b7811f8c1d34ac6cb",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_images.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "66562affdb606354f3a80b1020b387b6b188d7ddd1b6a228d04b8844f5b04039",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_projects.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3dc760e7a985893bda8f01ed2f27f331a979b661b81131d6811cc7cdf69194a1",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_users_keypairs.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "300c7ee8277bbac049bd77fec40438bc4c6233c5bfefb4f454cb4e6372e8a23e",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_subnets.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "84baaab76acbee43cf942bb6aab68561d819a74fa8b196c2d3ea21f97dc4d872",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_router_interfaces.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "30b4695637326ff65ffb6683439b2f92166d2c2efbfa456f9facd603ecca08e8",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_routers.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "75474a185434d868910e2b2dcf73bbe80407e4625418baf9d7407bf922863a71",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_router_interfaces.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1d90a01ec7ec904a27944f99c4cfb335192aac8110a03cbf30858db1d59e619e",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_networks.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "356b0c76824435f5ddeb31a8e263ab1143def9af8021e6bd1d7a0e6a92741571",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_workloads_precopy.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4a981d665865c2bb9d65bee9c373a8f31cd2314a225a24afd7d966ac376a2696",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_flavors.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fcc7c0834fad340ad1d812e3beac8ac33677268822f6ed96112cbb19af985cc1",
+   "format": 1
+  },
+  {
+   "name": "playbooks/deploy_conversion_hosts.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "89b268ed24ace2f61c19b44a7ed4307e8b1b7ef36c2c7bc6143d0768e2865d39",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_user_project_role_assignments.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7d1d5f722113978f6b3624314f1e715cc3e95bbb82953a795f38c055df19302a",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_security_group_rules.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "87fc72e9ecf7efe103b5e83609ce9e65d1d0e2dd58900160ebd9a8e68e9602cc",
+   "format": 1
+  },
+  {
+   "name": "playbooks/rekey_conversion_hosts.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "54ddbdf00c8dcc758964e29a860b3e5e523287b966c8edf635c4ee7aea41accf",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_images.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f441ba37335734d02865684aa2e613161327618fcbf9e4d6aa03d391f59c50ae",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_keypairs.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "60908353d179646e548018e7c78e727f777164f58874334f27ac510405b91b1a",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_user_project_role_assignments.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "69f2b8eb90341797c4336665fb6a45676673bff03c3d0764cb639f1f1e00cf27",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_keypairs.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "47a7346aa9d2fc093c761275ea7d04954b420c2676aefc087447106048b7a271",
+   "format": 1
+  },
+  {
+   "name": "playbooks/rollback_workloads.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "030feb33b31f18a1761f3798b53d83129e14edf5546fb618977632bcb038427a",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_security_group_rules.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b76a1979198a1fc38dbf7592e728980e1b34893f5d4997933d80e2f2137528a4",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_users.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "393c3f145047e412eb1d3d8b4f4919c58ea788f4ce8ec5e1697f055fa817da7f",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_workloads.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4eeafa862f934945921d20eb967ddfb77989a4fe96928fda87d5f0cbebc40662",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_security_groups.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "724a5b247baa99053dffbecec49c01e490c24fe26857d2694eded2f04d002260",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_security_groups.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5f53cbfc6c85ae5af7831e26c774242726ab6632b228ead70ae3b966096d777d",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_from_hypervisor.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "38465d727cfa55f48cc772ed8c118e1cc8bb58ccba4fa03b62192cb7148e19db",
+   "format": 1
+  },
+  {
+   "name": "playbooks/export_routers.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e377eab1146546bd0dceb552a82275838472dd47b9faa4d01127979cdc5181b3",
+   "format": 1
+  },
+  {
+   "name": "playbooks/import_networks.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c27aefe328aa45edea108b633308fdc359b3889e9890457762ccccfd28309b8f",
+   "format": 1
+  },
+  {
+   "name": "roles",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "84fdf3db51a85158e26c21e2ff1477c20c6ae1bdf9965213aff6e4db05e8de26",
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6ff6b901988a5fb926840b241a7a4c7ab0f7ef917c3815bf2fc7369d28dd1748",
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "321557cca79fec49f3597d7057111432e23c985d18841921be48427dd3c1a51c",
+   "format": 1
+  },
+  {
+   "name": "roles/export_detached_volumes/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "57ee0689c87738814626955d97e7b43d767f5146bd9a17f8d997a1ff40edde76",
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "631a0e0f9a3d4f9969d68e571ecac4f4f7b9ae3f56b8a41a2efa9c959ed38404",
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3eb23acf80f0a3e1b5733370c4773354560654f8dd68692eefdca76c35f32ad2",
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "bdfe884c4ddfe97846c3fc4d41247361eacb11e9c705c10c40cf356fa637c679",
+   "format": 1
+  },
+  {
+   "name": "roles/export_workloads/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "745d6066822b35e217386a82e11bd42522d221c3050ee229877040484c6a6c68",
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "40b6f680654520d0c23ee3009668ac7ca31a46ee4e84077656003878bc375464",
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9f7a910a014f10bd5aaeea706beb3b9926cfa1bc53d5c9bb7123d100bf592185",
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7fa3ed4ff0e2957e1050099584c2197aff1d5d9fa3a7d08b3846a49fdf09dc25",
+   "format": 1
+  },
+  {
+   "name": "roles/import_networks/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "eb7927586dfb182482770f1b08405f6a10637e77c38d931bd206d5319dc1cae1",
+   "format": 1
+  },
+  {
+   "name": "roles/import_images",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_images/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_images/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "784281f1ebfe6ff53b19310b52f9b24a384bacf0ae7a9079e408282257c92a92",
+   "format": 1
+  },
+  {
+   "name": "roles/import_images/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_images/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9ee26018f6f1c7ed80b66491f4ac210003f8c588d0fe850d3b1461675a99dc8e",
+   "format": 1
+  },
+  {
+   "name": "roles/import_images/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_images/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3cfa678b903b3eab7613bc4f48cdf54d83c6124dce7fe832496d95fb3a0a26c2",
+   "format": 1
+  },
+  {
+   "name": "roles/import_images/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "025e27cb1cd71f1a4da059a7a90d6bce1c59f43a14486267963ca33d26f2e3ea",
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "dd1f0fe929062bc0202689878847698b6567ed841ef5af1d6ecc10c96cb070a4",
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "94b0680b217dd3ecf1c6e9e40c865e2d5f4834449d9ab093d494f4a43e71ec53",
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "207b656495eab43ffc0ef26efd19210cf3d190012f39390b08d421932dabbc8d",
+   "format": 1
+  },
+  {
+   "name": "roles/import_flavors/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6e0fdf1f15e8b6350140de843534b33667a90513c3d121765b4fcad1123f7e55",
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b1ca2974507459f5272e2ebd901f579212dbef1d25d98c0032f149479a6fd497",
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f977703b7def6d97a8657e79a531000d3555adac973635491b67cd9645aba096",
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "207b656495eab43ffc0ef26efd19210cf3d190012f39390b08d421932dabbc8d",
+   "format": 1
+  },
+  {
+   "name": "roles/export_flavors/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ae876b54d0d7ce9df24dcf63efb379e5536f7a3dcc7aea446416af6c5d46d54a",
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c7ed29b37522cfd423a4e03d9539f8531a86923a710073f6e1d5fc53fbc26cd5",
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "bec555590fdaec92ea3d1c3c0cdb3ed101e8c1e11ee546c75b8445b7d672b7b1",
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c882103716385fc3819155fb193c19cf60de61063f062c0ee4a70d5188ad4a34",
+   "format": 1
+  },
+  {
+   "name": "roles/export_projects/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "66b7cee56be8ea78f75f8444fa52aca5186a82cd40c64fcc367db257163313cc",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1cfba0b97ba037cf03d60bfb210cf731d726422b18772970a303de69ee90a3ff",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2f608fe5ecd46bef4012a2ee3aa3a896fb6998be4a0b087f46feb05968848169",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a891d6d14d17843a1f7d655c8b727d9060085655b8de91c50bc9cd328c159f8c",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_groups/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "39c7e003ebeb27d2174714abbde82f844d2b53ddcf5466c27a7232504f60a8eb",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "cfdc50e15e6bc54602bf5cc7f21fde2b0ee76811ca77b2f1a92948ad490226b0",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/tasks/cutover.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "55130e511e9f2f589c1eb5a7c8389927ddafa4c320e31d57b06bd923eb465529",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/tasks/source_stop_settled.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "73f537a9941dd5944630476c32970e4a8bb3e2d00326b1dea1f68ecb00ddfca9",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/tasks/precopy.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "572be154a45b729d46bfc7895a4f906d3bd22d907d3f9b871a461c1450a03e80",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/tasks/conversion_link.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ff5bbf53875de35d47c6e9e166f83aad2710cdbb28a9fb1c5e0989e2936753b3",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4ee51b9caef20b890e28c67d0a6551543e7f3e337aedc104ba5f3058c81d934c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/tasks/rollback.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d4d06b5423c24f000f5447fd1a16f5ac7f9e02852c9aaf347fd49232909ec305",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4f5edc6b81a34815cac511b2616e6678fa835dc09295ced48dc92b679defce78",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads_warm/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e0fd64a3052aab53670ae0d6b3919196156744fda417ca707b837e2c2e1e29f0",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b396ab78bacacac6e515a8c1e3aadec1d521f43f6aef65b2fd32bcbbdcb9e08f",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c0a84c6e198d73d2de736c2160de10836aff6a7238a97aa7558eb52b94f88ea2",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "802e1693baf285da5d84c24ff3e489451aee64d340ff2a745804cd691a5acb64",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_dst/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2fb924080dc14cdd4db3c6db62a90b4a0c00a180249c9f0fab52589c8b739958",
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "23e0db77f1a26ab9614b3a86137761593fa232f5f159d83dcf2ae099986fbc5b",
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "63bf3dc603bcd146b6d08f5fc1c1b3dc016ac79fe153a5d215d71aeb4659135f",
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "23c478d8969da214149e60838ae2584eccec6e2c3d0e6fbdeeb6419acc8c5bad",
+   "format": 1
+  },
+  {
+   "name": "roles/export_router_interfaces/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2ae6bf1b9d13003af216ba2fb1a96e1a7bd1354f2edd055632208a83b5d77d7a",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fdcb84325785779f9c53dde03b19830ced30a8e3144481525aec428b55e6a620",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/tasks/workload.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "130fd1eac8fccea398c5e682ca6bf4738b22280bef97a97a7bb3d08daffd3b31",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/tasks/conv_host.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f649f4c7f9904f5ee63bf1c4ee28f4eac93dad3bf79f98e8c1a7eb30f69a924c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "66aea01113dca2cc0b3b1bbae11483c8c5101f60ab56be588da73628d52be9cf",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8895bd3f4f55b555e0f4621021dda0228f97168520285bb75dbf37380f3a0d8f",
+   "format": 1
+  },
+  {
+   "name": "roles/import_workloads/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "98833cc5f58d9346d772a9ef8c4d3a57271c64957c8afda41e1ee7f0580de95c",
+   "format": 1
+  },
+  {
+   "name": "roles/validate_data_dir",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/validate_data_dir/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/validate_data_dir/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "33a267bfb2bc95fc8623e0123f96b1258b9ac91c7c766e6c8f2540931c94097b",
+   "format": 1
+  },
+  {
+   "name": "roles/validate_data_dir/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/validate_data_dir/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1ff7172013fe2b76001027d0a2afa73f5e6d99384e8a6ada6ca4d38d50bea3d5",
+   "format": 1
+  },
+  {
+   "name": "roles/validate_data_dir/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8b18a3010fc257d73eeb9db4c58aacb8c8b12b54cfbe1de9a20e662f2a369b3b",
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b2b3e8a6132a47718b673cefbceae5428fda11dc011fc07e2617948be2d4bb42",
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/tasks/import_volumes.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "78034b5b9c2fe501bcacbc33369e80074f17c4f3b9ed1066d260dcc41f230f4d",
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4746a4e458db93f7a3b91aec7124ba67141eb6e66275018c006927b5122632fa",
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a64ef938ddb7fd5819e1593563b98f14b58508a70ef2a566e8d66a57add5318b",
+   "format": 1
+  },
+  {
+   "name": "roles/import_detached_volumes/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2b81b6e09cd9d8a885704796d722cb5745c784f37e597c59bc4b56dfdf9d943d",
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d0a4bc401166ec71584b688d9ce1e5c8e93df1191e50066f98915cce00027d5a",
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f08aad7fc536ba83d778f9693f0d9c67f9c14402eff8a4c816fb77c07a9278d7",
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "23c478d8969da214149e60838ae2584eccec6e2c3d0e6fbdeeb6419acc8c5bad",
+   "format": 1
+  },
+  {
+   "name": "roles/import_routers/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "43fffdee4e8f590167b129db6d7090b99d92b57c9bef59adf5d52157fe88372b",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9b24ac2daf4de72b59b6de9f1946d1556000a2eb82ed25f80e3debe7aac3f55c",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c72ca0636c7dd94cc9ec519f8b3e554e5920bdf64bb9804d4a360181bfdbc7f6",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c724347274d6c6f9834a144368cff59255aba5cde66f94f2ddfcf0fb3ff5b1a9",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f8cc7f01499f1d43a463fb635b02e1b75732beeadc5f16c315d6b47d87b70be1",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/templates",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_common/templates/clouds.yaml.j2",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "eef1a4d4c4f84b6438aedda30b4319fc7a9d6391fe3705b8f5f80033a193c353",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "51cf03d245399bdb0dacc8b762489715d7d856379285d5c989dd6c79ed393b9b",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "54fbbf5cb77e09831db41d1cd3d0bac9e982e06eed895faaf329796ac1c1cc41",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4f456deabf9490ff412a040714699a88fd62bbece2bb9b6482bc8cd429725b2b",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c63f65a0943c1905f525c8b50dab228c0719fd7cf9c5ca34a936841b54b279d2",
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "37c79612804297ddcbfd8a94a3b3bf29ce43f41961709be525d568ed12d1e743",
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "89df85c0c576ad79e7b5fb4b281227124056d01dfeba01c77577911bafd81512",
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d41544d130b451fa8ed5f8fb9132734a9d7c46731650c7ce7b34ac6f7712ffd8",
+   "format": 1
+  },
+  {
+   "name": "roles/import_keypairs/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "015912b2fc7bf0f66de3742ce17a805f8324285b7b17b57a826c4c902096b2c1",
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "506c6a162070ae78c8d3fcb548d42dc7a15c970609b05be445598c5e6bd01c36",
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1958b774921067e544ccf645fba7bb2d6b638915b0bc7b83caf41ad4b714de3b",
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7fa3ed4ff0e2957e1050099584c2197aff1d5d9fa3a7d08b3846a49fdf09dc25",
+   "format": 1
+  },
+  {
+   "name": "roles/export_networks/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "654d4a0786798fb3f41b6020792086bc844c999ef93d55e33432a9f5f217b07e",
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "21dea79f18f8f55ab92e632365ca87f0ac9ebd3ed9a02c3e1d16703497343104",
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d1a942a79a44a7057bbfad0130b786c327b745521a58fff9d91a73e6308f6e1a",
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "23c478d8969da214149e60838ae2584eccec6e2c3d0e6fbdeeb6419acc8c5bad",
+   "format": 1
+  },
+  {
+   "name": "roles/export_routers/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ac08b23a3edc29a9b10c5e874c347102ca2f7ec7d43969ebcd7b2761a7fc9552",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1aab986dbeb0cfe39b90eea11695248ffdbf848dd021e90b24e4f196ce7253bb",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/rhsm_unregister.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "303dc1f7a2082c11e988cd5d23d8a28d60bb31323ac0f628edab3652f29b77ed",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/link_insert_authorized_key.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1de3febaef6adafa54b7ff37c2846d7e57462423263d4800a2341865b124d726",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/ubuntu.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1d0dc3b61e3a74b10cf8795158ff7195be2f6a63ffa7cdd58c8506ad933f1bae",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/centos.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "46590781e72d01aa65632d3ff9ba83a5d5a9f9fed8a5ffafffc4000f7a73fda9",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/enable_password_access.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8742fcbd710a46b2bb1aabcd2b2bb1749769ccd220dfd1af0aea04f6b5cbccfb",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/link_insert_private_key.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e5be08d9ce890ed2527de38998e39a4557a1e082d783a8e9610783ba904c09e5",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/sshd_link.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6cdb8e1fa5d6d65a9ce72251d15f84e9c4fec3ab0aa4c6318969af03301e0439",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6609625b2af5c61e51fa23399b38e2739de22509294a14fc01a87de7240d3d59",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/tasks/rhel.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "531995eaa33df2cdb3f5cec370301fd60d8876f1b52925ed82bad4aca28a9fe5",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b9d6d8f6e2a13e353aad6baeffbf4ec2511b1771bb6de5b6a25237eee153fa01",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host_content/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "58e523ed4033b80d38c6bacacc7001234a48a426f73dc7859dd4e777b7a2e524",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6cf68a09561d9bcf0b2772c4ebb33f19487fd99bf76db7e541c5aaa1be9c7881",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/tasks/export_single_user_keypairs.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ae4e9c92cb071b324a7d53b8108d2c71229ed97387d851506666bbcdf374a25d",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "85e8140d43080e74aba793fc5f80430e2df29f482e10b6c89f12d07a34027b08",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "773d651c07075314d11ce8fb1a832bb0bb137330c01f6092d961ca657eac8c0e",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users_keypairs/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "97eb517a1c8e723cfc9f497a7bad17c9c7d868dff8c116de9883f9b2a474e7ab",
+   "format": 1
+  },
+  {
+   "name": "roles/export_images",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_images/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_images/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5fde2d2dba1c65e1f57a2ba905893f5a2a5c353dcd47028ae36eb258d971bfbf",
+   "format": 1
+  },
+  {
+   "name": "roles/export_images/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_images/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2257adf1f6efa12b502220d1813d8f6ea45bc6597744478e36a7345c215bfef0",
+   "format": 1
+  },
+  {
+   "name": "roles/export_images/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_images/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "aea54246d6f6089ee2f596e50816da5f9a3d034f5945a1dc46471333969b8002",
+   "format": 1
+  },
+  {
+   "name": "roles/export_images/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1c15abd7aa9a620af46c86f50097c8daeb7bd280ebc13ca71c8e62a47493d8ff",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ef727ac051e5d925c7b17b439d38b32f34c027d37ab8c2341ea35be4868584cf",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "58db32c1628abb4e5347df534850bd60b9f33ce7f5c04388f60c21cfd1598836",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "66bb279bb88f1a0967ab8b00884924a0d26cddc455b52fc109ee486dd091d81e",
+   "format": 1
+  },
+  {
+   "name": "roles/prelude_src/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fd83dd5d0d544dbc71903e09988a9869ca827ee350c9ab88ed65b6727ce05262",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "52dbdcd606c0384bfcfc1b2a0cf1f40e76156603b5a9551557fc9143509fef9b",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b26f59333e38e3f53e68d30db62c10c5a7d3477562b30050a2023d51a8d157e9",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a891d6d14d17843a1f7d655c8b727d9060085655b8de91c50bc9cd328c159f8c",
+   "format": 1
+  },
+  {
+   "name": "roles/export_security_group_rules/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "925f098b16cd0f980f653beba869926dd72dfc2e8c67d18acc9c029d5f5d9701",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5c8075fc0cd64918d8c73ae6c6c202742e2d572da069b2bfd8aac3bf4c42680c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "08cb206688ab079f9d345c218cd79fe69f19f8b7a720fa842b10d9a3a7b5761a",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a891d6d14d17843a1f7d655c8b727d9060085655b8de91c50bc9cd328c159f8c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_group_rules/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "452c514c30d94ea22daa4926e36308b8092e36a7dd2439549abd20412d1b06ce",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "36c7a649a957e623d1f00fa5b6c29c06b0c24f85464703e482c29844947c03d6",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9337d0265fba4ddb05c46c565b6bcd9368c1f46817f3c5e555022314ccf71fa1",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_users/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4f456deabf9490ff412a040714699a88fd62bbece2bb9b6482bc8cd429725b2b",
+   "format": 1
+  },
+  {
+   "name": "roles/export_users/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7eb2fe0c02c917772ebf82c06e6da4d8ebbb8df7e67a2118803978ed4122f547",
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e491d83272de8828047b7b86764db67aed3f4bf42a269d79c4c9119765f16e05",
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f962773f819f1bb07b9d36dd8389d7ff7d24ea94174b118d340d42067ceaeac",
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f19ec9ebd03a28d4a5b2a4706beff6af2a21b1e3fdac5654700bce6cbc364e15",
+   "format": 1
+  },
+  {
+   "name": "roles/export_user_project_role_assignments/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b416b9b611191abc7527a5775f8c1d3634417f2a7c935210db26037f4cfaab59",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fd369fda22f9f1bc30bec9dc32eebca6de52013560937ab4b2190113dc019dd4",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b9f09bf54a1a2bbf5bc0d8f8c6e56b9b1176951776e9d79db657ac2925d886a5",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a891d6d14d17843a1f7d655c8b727d9060085655b8de91c50bc9cd328c159f8c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_security_groups/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a20a536bf3181211f0552079fd5f105fcb92af5decc8d0c5439b7baf407793b0",
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d07e1b032b20110f9d3f74db34df14943b2d3993c582db34f38d502739681ae9",
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3e9b47342e3f9ce7d225970da84f63b8ef2a8a3db1d2a150d255da07c81903a6",
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ad664b73bd6fa1d2606db8c485a4bc2375e9701d0646901f9f25afe97c6c7994",
+   "format": 1
+  },
+  {
+   "name": "roles/import_subnets/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "80cf08c87738c5b9573cdf0e4e85f22530f2cc06479a64e88f764bbfd6e7d93d",
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "561ad508df928853139b25520b1825f4a69439379bbecc8fee5f8162d940f5f4",
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "15a2b1380a26fc9c67c04b4e7da56f6fe246d5228d25aeba4e3365bfff6b03b7",
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ad664b73bd6fa1d2606db8c485a4bc2375e9701d0646901f9f25afe97c6c7994",
+   "format": 1
+  },
+  {
+   "name": "roles/export_subnets/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "988d98eef609e581837fd17b93917eb95e93a80bdc245dbea7db41158d299edc",
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e52b88046a1b830e4b1d2fae721d0df6a2bbddc986d7185188512f78f7709ead",
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3c7b1bd24da50dfcfd6d5f3ec10bed7e2aa058b1da83bd872939d2f5c09e74dd",
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d41544d130b451fa8ed5f8fb9132734a9d7c46731650c7ce7b34ac6f7712ffd8",
+   "format": 1
+  },
+  {
+   "name": "roles/export_keypairs/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c3a0f9e333bec1d68ebe3fa3b609f440a88bc8ac334b08cc65245af1ada83d09",
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f9014dd92a032fefa5c1088fbc6887ee8a07da4bc8e0f75cc7dac3a5c915432a",
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0c073b706e753e54890d54e2e0e40899c542fe16e39c51f3971f13ab106b4936",
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f19ec9ebd03a28d4a5b2a4706beff6af2a21b1e3fdac5654700bce6cbc364e15",
+   "format": 1
+  },
+  {
+   "name": "roles/import_user_project_role_assignments/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "45616c79096fe637cc7b22f86ff2f396f9cbe01a77006d3a7bd677a8a2ba5c13",
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a1d2c19db815a60ac5ef60159e73be355c24760759ae3de83203ff5837618997",
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1030f74d3275b48b0ddf77eb5f844077bef751d0a425bae15b0131df934e70f7",
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c882103716385fc3819155fb193c19cf60de61063f062c0ee4a70d5188ad4a34",
+   "format": 1
+  },
+  {
+   "name": "roles/import_projects/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2a3561ff8b64c31630f4c781eaca69f3613f464f7c370033af6b4e2e399f96a0",
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4a4878b5b9a6bbc02a33040d47bd66e6eaf8ec16804129c01b5f854450dcfe1c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/tasks/workload.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "80f77f2262b78924acc90dee5f0d627e91673e83312fa2fe6ef901481039243e",
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "f7859c22de01e44010d74f297b2c793fd05e080069318eac658ff54bc4ebad60",
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/tasks/process_disk.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c61740d1f081cbb567d07971527046bfdb094d42043fc35951d98c9784864564",
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e697caf13e22b4b0621773efad381d51f4385e54531c53b1d5431700ae575e8d",
+   "format": 1
+  },
+  {
+   "name": "roles/import_from_hypervisor/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "96b032882977ee23c1600a57506bf5d3d51e019f1bfdfd6e12f418b3adf2ef15",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "18da8e0f476ef15197ba8ba1fab9f9a99a7cfa17e76028d5d9986a615603f15c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3940ec2d190f960c73f80a1e311d2893bb33648271b10c6e2a6dc94d2ed93c41",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c929c599189509550575ab6d7634449fb73c9de9cfa0f5773b63cf899b79b9dc",
+   "format": 1
+  },
+  {
+   "name": "roles/import_users_keypairs/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "9f3f82a18792a6e930da397c45c9891ca9452057c5fbc1d922854015b0e0b839",
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b9674319fb8dab813a6699f01e73508441fe120c4398da323b8ee01f12cc5773",
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "51e55cc75d614e6a8c0614535500f9d44d8e18758d66dde8d5755f9f3cc59bdf",
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "bc63094a2609c01a15c64493736f53635cd9eeba6d2350eaefbd408d8f10e0e8",
+   "format": 1
+  },
+  {
+   "name": "roles/validate_resource_files/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3f16993ec396071ba4213db881b79e677f7f7d0fab322b4b6a2a9d8a7e8eac5d",
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2864e43591a8ea63788745ef0edac680a693916daa5dfbbd4a5a2656a9955f46",
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ad624442d32b78344ff7fe95eb91e92f330b2ceb3f8d3d9e599c0f2a345a951c",
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "23c478d8969da214149e60838ae2584eccec6e2c3d0e6fbdeeb6419acc8c5bad",
+   "format": 1
+  },
+  {
+   "name": "roles/import_router_interfaces/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "110bb092563dd24959748a614e5e43fa01224aa399e9c0babe3bee04fc09c471",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/meta/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "209560985f1c340cb84f191d2266947450f11fcdacd8c20202b10bdf49898cb3",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/link_prepare.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2bcc3a4ed37337379de07ae5faee7bd74e5035696ee7f0114ad0399f6b9e2cf0",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/create_network.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "00f52701994840977914f8a0ad548d9e16cb0336049ca3d0caf7451e13b44305",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/create_fip.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6e4ff64aa784c47ce269e9c8b2680e7415fa220d47c300c31d862be2234dc080",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/conv_hosts_inventory.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6017e7d84aa60d22cca95e22cf6fbabfa6870ccec4e0b10467bccd7b7cedfab2",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/delete.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "c6b60209f65a0e30defc5e9998672c64ea05d3237cf94f0db89a184ca580d0fb",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/delete_network.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "dd884c4524b7d49c74d150c52b787af73c1c65d69ac8fa8c6770d3ce6d03fa73",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/conv_host_details.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d17923ee336e77ff82bae9988016afdeb7d352f841c09c0348bcf337efa9c2d0",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/generate_keypair.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "23505fc65ad540240443693c0ef00882d062d6b55004fbe9484baaa9955251fb",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/reboot.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5b20053cc6567892b8ffd616be7679faa35eb1bcc6a3de74450abcf1a039fbe3",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "40f9022ab9d47813944ce013baacda42807fbfe18b1d1ec45c0b69815ee110e3",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/tasks/conv_host_inventory.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4b5455e9a5c0c52d7df88e007060ec0dc2c3c7e949ba05844c1417218a969018",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "404e2ff9ecb99a5842ebc6f090bde9d53fcb2a5cef9a9004a5496ce33a2e054c",
+   "format": 1
+  },
+  {
+   "name": "roles/conversion_host/README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "73988d8033f3f7ed23a547da86cec1275f2d3360876d2fe684f004693d5b3389",
+   "format": 1
+  },
+  {
+   "name": "meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "meta/runtime.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "436408464e2f3d0e6936e368b080602a1a9f42109fc281b3302a855f153ef911",
+   "format": 1
+  }
+ ],
+ "format": 1
+}

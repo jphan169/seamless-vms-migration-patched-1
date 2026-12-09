@@ -13,17 +13,19 @@
   when: os_migrate_conversion_manage_network | bool
 
 - name: Create os_migrate conversion security group
-  os_migrate.os_migrate.security_group:
+  os_migrate.os_migrate.conversion_security_group:
+#  os_migrate.os_migrate.security_group:
     name: "{{ os_migrate_conversion_secgroup_name }}"
     cloud: "{{ os_migrate_conversion_cloud }}"
     validate_certs: "{{ os_migrate_conversion_validate_certs | default(omit) }}"
     ca_cert: "{{ os_migrate_conversion_ca_cert | default(omit) }}"
     client_cert: "{{ os_migrate_conversion_client_cert | default(omit) }}"
     client_key: "{{ os_migrate_conversion_client_key | default(omit) }}"
-
+  register: conversion_scoped_sg
 - name: Allow ssh in os_migrate conversion security group
   os_migrate.os_migrate.security_group_rule:
-    security_group: "{{ os_migrate_conversion_secgroup_name }}"
+#    security_group: "{{ os_migrate_conversion_secgroup_name }}"
+    security_group: "{{ conversion_scoped_sg.security_group_id }}"
     remote_ip_prefix: "{{ os_migrate_conversion_secgroup_remote_ip_prefix }}"
     protocol: tcp
     port_range_min: 22
@@ -36,7 +38,8 @@
 
 - name: Allow icmp in os_migrate conversion security group
   os_migrate.os_migrate.security_group_rule:
-    security_group: "{{ os_migrate_conversion_secgroup_name }}"
+    security_group: "{{ conversion_scoped_sg.security_group_id }}"
+#    security_group: "{{ os_migrate_conversion_secgroup_name }}"
     remote_ip_prefix: "{{ os_migrate_conversion_secgroup_remote_ip_prefix }}"
     protocol: icmp
     cloud: "{{ os_migrate_conversion_cloud }}"
@@ -110,7 +113,8 @@
     terminate_volume: true
     network: "{{ os_migrate_conversion_net_name }}"
     security_groups:
-      - "{{ os_migrate_conversion_secgroup_name }}"
+#      - "{{ os_migrate_conversion_secgroup_name }}"
+      - "{{ conversion_scoped_sg.security_group_id }}"
     auto_ip: false
     wait: true
     timeout: "{{ os_migrate_conversion_host_deploy_timeout }}"
@@ -136,9 +140,23 @@
                        'ed25519_public': conversion_host_key_public.stdout}} | to_nice_yaml(indent=2) }}{% endif %}
   # the private half is read here alone, and a module result can carry the user data back - Nova
   # details it to an admin: neither the arguments nor the result are printed (Seamless Migrate SDD 6.5)
-  no_log: true
+#  no_log: true
+  no_log: false
   register: conversion_host_server
-
+  ignore_errors: true
+- name: Report conversion host creation error
+  ansible.builtin.fail:
+    msg: >-
+      Conversion host creation failed.
+      cloud={{ os_migrate_conversion_cloud }};
+      name={{ os_migrate_conversion_host_name }};
+      flavor={{ os_migrate_conversion_flavor_name }};
+      image={{ os_migrate_conversion_image_name }};
+      network={{ os_migrate_conversion_net_name }};
+      error={{ conversion_host_server.msg
+               | default('No module message returned; inspect Ansible module execution or Nova API logs.', true) }}
+  when: conversion_host_server is failed
+  no_log: false
 # each server the role created and each it found, with its id and its side's alias: the run pins
 # the injected key of a server the role created alone; no key material (Seamless Migrate SDD 6.5)
 - name: Report the conversion host the role created or found

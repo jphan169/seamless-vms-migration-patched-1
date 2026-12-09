@@ -61,3 +61,7 @@
     client_key: "{{ os_migrate_src_client_key | default(omit) }}"
   loop: "{{ export_images_ids_names }}"
   when: os_migrate_export_images_blobs
+# Only reached when the preceding scan/export tasks succeeded.
+- name: Ensure images resource file exists after successful export
+  os_migrate.os_migrate.ensure_resources_file:
+    path: "{{ os_migrate_data_dir }}/images.yml"

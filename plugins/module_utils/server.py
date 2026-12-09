@@ -18,6 +18,7 @@ from ansible_collections.os_migrate.os_migrate.plugins.module_utils import (
     exc,
     reference,
     osm_resource,
+    guest_metadata,
 )
 from ansible_collections.os_migrate.os_migrate.plugins.module_utils.server_floating_ip import (
     server_floating_ips,
@@ -31,6 +32,34 @@ from ansible_collections.os_migrate.os_migrate.plugins.module_utils.server_volum
     server_volumes,
     ServerVolume,
 )
+
+#def ensure_volume_guest_agent(conn, sdk_params):
+#    """Local policy: enable QGA on volume roots before Nova reads their metadata.
+#
+#    Deliberately enables the channel even if the destination previously said no.
+#    This exposes the channel; the guest still needs qemu-guest-agent installed.
+#    """
+#    for mapping in sdk_params.get("block_device_mapping", []):
+#        if (str(mapping.get("boot_index")) != "0"
+#                or mapping.get("source_type") != "volume"
+#                or mapping.get("destination_type", "volume") != "volume"):
+#            continue
+#        volume_id = mapping["uuid"]
+#        volume = conn.block_storage.get_volume(volume_id)
+#        metadata = volume.volume_image_metadata or {}
+#        enabled = ("yes", "true", "1", "on")
+#        if str(metadata.get("hw_qemu_guest_agent", "")).lower() in enabled:
+#            continue
+#        conn.block_storage.set_volume_image_metadata(
+#            volume_id, hw_qemu_guest_agent="yes"
+#        )
+#        volume = conn.block_storage.get_volume(volume_id)
+#        actual = (volume.volume_image_metadata or {}).get("hw_qemu_guest_agent")
+#        if str(actual).lower() not in enabled:
+#            raise exc.InconsistentState(
+#                "Root volume %s: hw_qemu_guest_agent was not persisted; "
+#                "destination server creation aborted." % volume_id
+#            )
 
 
 class Server(osm_resource.Resource):
@@ -136,8 +165,14 @@ class Server(osm_resource.Resource):
             self.update_sdk_params_block_device_mapping_copy(
                 sdk_params, block_device_mapping
             )
-
+#ADD metadata guest agent
+        guest_metadata.apply_boot_metadata(
+            conn, sdk_params, self.info().get("boot_image_metadata")
+        )
         sdk_srv = conn.compute.create_server(**sdk_params)
+# ADD CHECK PARaM
+#        ensure_volume_guest_agent(conn, sdk_params)
+#        sdk_srv = conn.compute.create_server(**sdk_params)
         if on_create is not None:
             on_create(sdk_srv)
         # Wait for the server before we attach Floating IPs, otherwise

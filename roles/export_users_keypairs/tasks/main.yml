@@ -25,3 +25,8 @@
   loop: "{{ export_users_ids_names }}"
   loop_control:
     loop_var: export_user
+
+# Only reached when the preceding scan/export tasks succeeded.
+- name: Ensure users_keypairs resource file exists after successful export
+  os_migrate.os_migrate.ensure_resources_file:
+    path: "{{ os_migrate_data_dir }}/users_keypairs.yml"
