@@ -8,5 +8,5 @@
 openstacksdk>=4.22.0
 python-openstackclient>=10.5.0
 passlib>=1.7.4
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 jmespath>=1.1.0
